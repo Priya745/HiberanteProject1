@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<hibernate-configuration>
+	<session-factory>
+		<!-- Database connection -->
+		
+		<property name="hibernate.connection.driver_name">com.mysql.cj.jdbc.Driver</property>
+		<property name="hibernate.connection.url">jdbc:mysql://localhost:3306/hybernatedb</property>
+		<property name="hibernate.connection.username">root</property>
+		<property name="hibernate.connection.password">mysql1234_</property>
+		
+		<!-- hibernate settings -->
+		<property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+		<property name="hibernate.hbm2ddl.auto">update</property>                            <!-- hbm2ddl = hibernate mapping to DDL -->
+		<property name="hibernate.show_sql">true</property>
+		<property name="hibernate.format_sql">true</property>                                <!-- this gives easy to udnerstand queries -->
+		
+		<!-- Entity mapping -->
+		<mapping class="com.learn.hibernate.hibernateproject2.MyEmployee"/>
+		
+	</session-factory>
+
+</hibernate-configuration>
